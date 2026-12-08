@@ -1,10 +1,11 @@
-void msort(std::vector<int>& arr, int l, int r) {
+void msort(std::vector<int>& arr, int l, int r) { // 左闭右开
+    r--;
     if (l >= r) {
         return ;
     }
     int mid = (l + r) / 2;
-    msort(arr, l, mid);
-    msort(arr, mid + 1, r);
+    msort(arr, l, mid + 1);
+    msort(arr, mid + 1, r + 1);
 
     std::vector<int> tmp(arr.size());
     int i = l, j = mid + 1, k = l;
