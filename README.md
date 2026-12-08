@@ -20,6 +20,10 @@
 
 [归并排序](./code/mergeSort.cpp)
 
+### 数论
+
+[快速幂](./code/fastPower.cpp)
+
 ### 字符串
 
 [后缀数组](./code/suffixArray.cpp)
