@@ -24,6 +24,8 @@
 
 [快速幂](./code/fastPower.cpp)
 
+[中国剩余定理](./code/ChineseRemainderTheorem.cpp)
+
 ### 字符串
 
 [后缀数组](./code/suffixArray.cpp)
