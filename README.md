@@ -10,9 +10,15 @@
 
 ## 简介
 
+强调**插入即用**
+
 只是代码，*Java*码风，没有注释与解释
 
 一般只收录用的多的、较难的（不是**特难**）
+
+## 注意
+
+绝大部分代码使用 0-base
 
 ## 具体内容
 
@@ -24,7 +30,13 @@
 
 [快速幂](./code/fastPower.cpp)
 
+[扩展欧几里得](./code/exgcd.cpp)
+
 [中国剩余定理](./code/ChineseRemainderTheorem.cpp)
+
+### 图论
+
+[最小生成树](./code/minimumSpanningTree.cpp)
 
 ### 字符串
 
