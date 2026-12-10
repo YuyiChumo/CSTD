@@ -12,13 +12,24 @@
 
 强调**插入即用**
 
+尽量保证**可维护性**
+
 只是代码，*Java*码风，没有注释与解释
 
 一般只收录用的多的、较难的（不是**特难**）
 
 ## 注意
 
+所用代码中模板如下或[这里](./code/mainSTD.cpp)
+- std::string -> String
+- bool -> boolean
+- long long (int64_t) -> long
+- const -> final
+- std::cout -> System.out.print()
+
 绝大部分代码使用 0-base
+
+有的代码类别（如图论）有的代码**看似相同**，但**实际不同**（如建边），实际使用请注意鉴别
 
 ## 具体内容
 
@@ -35,6 +46,10 @@
 [中国剩余定理](./code/ChineseRemainderTheorem.cpp)
 
 ### 图论
+
+[dijkstra最短路](./code/dijkstra.cpp)
+
+[spfa最短路](./code/spfa.cpp)
 
 [最小生成树](./code/minimumSpanningTree.cpp)
 
